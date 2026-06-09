@@ -1,0 +1,32 @@
+body{
+background:#f5f5f5;
+}
+
+.hero{
+background:url('https://picsum.photos/1920/700');
+background-size:cover;
+background-position:center;
+height:70vh;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+}
+
+.hero h1{
+font-size:4rem;
+font-weight:bold;
+text-shadow:2px 2px 5px black;
+}
+
+.card{
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+footer{
+margin-top:50px;
+}

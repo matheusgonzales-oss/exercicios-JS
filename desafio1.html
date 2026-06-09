@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Games Online</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.titulo{
+    text-align:center;
+    font-size:40px;
+    color:#00ff99;
+    margin-bottom:20px;
+    border-bottom:2px solid #333;
+    padding-bottom:10px;
+    letter-spacing:3px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+}
+
+/* NOTÍCIA PRINCIPAL */
+.principal{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+    background:#1b1b1b;
+    padding:15px;
+    border-radius:10px;
+}
+
+.principal img{
+    width:320px;
+    border-radius:10px;
+}
+
+.principal h1{
+    font-size:38px;
+    color:#fff;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.card{
+    background:#1b1b1b;
+    padding:10px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.card p{
+    margin-top:10px;
+    font-size:16px;
+    font-weight:bold;
+}
+
+/* LATERAL */
+.lateral{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.destaque{
+    background:#1b1b1b;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.destaque img{
+    width:100%;
+}
+
+.destaque p{
+    background:#6a00ff;
+    color:white;
+    padding:12px;
+    font-weight:bold;
+}
+
+.noticia{
+    display:flex;
+    gap:10px;
+    background:#1b1b1b;
+    padding:10px;
+    border-radius:10px;
+}
+
+.noticia img{
+    width:90px;
+    border-radius:8px;
+}
+
+.noticia p{
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="titulo">GAMES ONLINE</div>
+
+    <div class="grid">
+
+        <!-- ESQUERDA -->
+        <div>
+
+            <div class="principal">
+                <img src="">
+                <h1>
+                    Novos jogos multiplayer 
+                </h1>
+            </div>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="">
+                    <p>Diablo3 esta na sua 38 temporada</p>
+                </div>
+
+                <div class="card">
+                    <img src="">
+                    <p>jogo com mais atividades atualmente</p>
+                </div>
+
+                <div class="card">
+                    <img src="">
+                    <p>Cod mobile anuncia premiação milionária </p>
+                </div>
+
+                <div class="card">
+                    <img src="">
+                    <p>Publicidade / Banner Gamer</p>
+                </div>
+
+                <div class="card">
+                    <img src="">
+                    <p>Streamer</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- DIREITA -->
+        <div class="lateral">
+
+            <div class="destaque">
+                <img src="">
+                <p>Battle Royale recebe modo inédito e surpreende jogadores</p>
+            </div>
+
+            <div class="noticia">
+                <img src="">
+                <p>MMORPG ganha expansão com mapa gigante</p>
+            </div>
+
+            <div class="noticia">
+                <img src="">
+                <p>Game mobile viraliza nas redes sociais</p>
+            </div>
+
+            <div class="noticia">
+                <img src="">
+                <p>Nova geração de consoles promete gráficos ultra realistas</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
